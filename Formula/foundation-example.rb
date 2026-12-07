@@ -4,28 +4,28 @@
 class FoundationExample < Formula
   desc "Command-line interface of foundation-example"
   homepage "https://github.com/mobile-club/foundation-example-cli"
-  version "0.2.0"
+  version "0.3.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.2.0/foundation-example-0.2.0-darwin-arm64.tar.gz"
-      sha256 "ccc7982b6751df05b809c22e6832d6d0ef2324fa041956829e242984ea9a9a12"
+      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.3.0/foundation-example-0.3.0-darwin-arm64.tar.gz"
+      sha256 "8249a7f38c6d368a83cafddc8177d402b9cd085de3923129b645a9a33bbfef9f"
     end
     on_intel do
-      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.2.0/foundation-example-0.2.0-darwin-x64.tar.gz"
-      sha256 "ce5b2906be1f8b9bb1bedd3f6115e60d85b992c2ff96237788ebbdc86a320cea"
+      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.3.0/foundation-example-0.3.0-darwin-x64.tar.gz"
+      sha256 "ab43183e9163f6fc932efae698a0ad5b60f0537cc6efee8728c208068fe480fb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.2.0/foundation-example-0.2.0-linux-arm64.tar.gz"
-      sha256 "aab5e7c4829aa55fbc6c56ae965d9eb094cd08ab17f57d6b6fe43d8c0aed59c2"
+      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.3.0/foundation-example-0.3.0-linux-arm64.tar.gz"
+      sha256 "135d7f4fd0a91e20c277f37c1a1942f38df0e61d98777f3dba462ae6482d8ac4"
     end
     on_intel do
-      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.2.0/foundation-example-0.2.0-linux-x64.tar.gz"
-      sha256 "a986418de8a2148dbeeebdcf4e6cb33ee1a793c8b06ada543d23235558749740"
+      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.3.0/foundation-example-0.3.0-linux-x64.tar.gz"
+      sha256 "d7fc9c9415eb596cda04aa88a473682c442cb23f5e5103e7c474bcd9072cf51b"
     end
   end
 
@@ -36,6 +36,8 @@ class FoundationExample < Formula
     libexec.install Dir["*"]
     (libexec/".install-channel").write "homebrew"
     bin.install_symlink libexec/"bin/foundation-example"
+    bash_completion.install libexec/"share/completions/foundation-example.bash" => "foundation-example"
+    zsh_completion.install libexec/"share/completions/_foundation-example"
   end
 
   test do

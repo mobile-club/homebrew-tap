@@ -4,28 +4,28 @@
 class FoundationExample < Formula
   desc "Command-line interface of foundation-example"
   homepage "https://github.com/mobile-club/foundation-example-cli"
-  version "0.4.1"
+  version "0.4.2"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.4.1/foundation-example-0.4.1-darwin-arm64.tar.gz"
-      sha256 "9eab3621d5f71368a62a5e05dfa082dfcc06cf131fb2be7a4102a8f5d6885f50"
+      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.4.2/foundation-example-0.4.2-darwin-arm64.tar.gz"
+      sha256 "6106141a68520906a4bdb1fd802ace8bdbd0ce2d4d6cbc4dcaa64c030b6ee81b"
     end
     on_intel do
-      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.4.1/foundation-example-0.4.1-darwin-x64.tar.gz"
-      sha256 "8f6776ed4fd5bea6ddbb4833ee38505fa7f05ce000fab3e85515d5a78f4f1ffb"
+      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.4.2/foundation-example-0.4.2-darwin-x64.tar.gz"
+      sha256 "9df6fa5e63b9f77e6f3c9e6244f9839899ac7f9a1b7ec18bc6c50ea24aed9922"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.4.1/foundation-example-0.4.1-linux-arm64.tar.gz"
-      sha256 "b90a5ac96a75086718242584a3d346a15ddc57f53a8ee102473e8833ae3a384f"
+      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.4.2/foundation-example-0.4.2-linux-arm64.tar.gz"
+      sha256 "1d50926b98ac2911e710f70e3ed6d1807465c913e28cc892e6e925164c135511"
     end
     on_intel do
-      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.4.1/foundation-example-0.4.1-linux-x64.tar.gz"
-      sha256 "886f8ea6a317a020087f7b0bc0564ae2cc507409f7b0a3e71f70c0dcc24eeac3"
+      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.4.2/foundation-example-0.4.2-linux-x64.tar.gz"
+      sha256 "5d1929e888545433ce662703bdca6de0abd68edae413f27e01b549c3f6157ebe"
     end
   end
 

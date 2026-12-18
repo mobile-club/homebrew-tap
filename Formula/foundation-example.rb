@@ -4,28 +4,28 @@
 class FoundationExample < Formula
   desc "Command-line interface of foundation-example"
   homepage "https://github.com/mobile-club/foundation-example-cli"
-  version "0.4.6"
+  version "0.4.7"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.4.6/foundation-example-0.4.6-darwin-arm64.tar.gz"
-      sha256 "377c2ed408acb7942ca7b9454556439fca68a0ac44e667b40a376e333b214160"
+      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.4.7/foundation-example-0.4.7-darwin-arm64.tar.gz"
+      sha256 "040822c27dedbc0b2c99a50280a022ca12cdd8d1cd722c1d1fff5dac2177b631"
     end
     on_intel do
-      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.4.6/foundation-example-0.4.6-darwin-x64.tar.gz"
-      sha256 "75e322d6e9adbcfd4c319fc841cd67e8914846422b97cc24f9af33342a4a7906"
+      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.4.7/foundation-example-0.4.7-darwin-x64.tar.gz"
+      sha256 "5189ecc8449ea7d569060c83fd0e93446855e7080effea04c29138dfcdd96cb7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.4.6/foundation-example-0.4.6-linux-arm64.tar.gz"
-      sha256 "f13aac4bca03916944d7b39c8490d7e6ff79620901c063c79584016aa73e1ee7"
+      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.4.7/foundation-example-0.4.7-linux-arm64.tar.gz"
+      sha256 "970012461a5dfdc5bf8bbe31989800ceab5ba3f9d5a9c2d8b8e9853f3d4ce43d"
     end
     on_intel do
-      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.4.6/foundation-example-0.4.6-linux-x64.tar.gz"
-      sha256 "c358a817f9cc56a6b73474265f2c037b13b891d6c2807cea0056cb845ffe770f"
+      url "https://github.com/mobile-club/foundation-example-cli/releases/download/v0.4.7/foundation-example-0.4.7-linux-x64.tar.gz"
+      sha256 "b596a135a421f40bc65f4719668c9981df939302c6c06a2cb410b73c7bc1474f"
     end
   end
 
